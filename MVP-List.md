@@ -1,7 +1,8 @@
 SuperRental, a Roofstock clone, is an online marketplace application for users to buy rental properties nationwide with comprehensive comps.
 
 1. Hosting on Heroku (one day)
-2. New account creation, login, and guest/demo login (=2 days)
+2. New account creation, login, and guest/demo login (2 days)
+
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (looking into comps details and favorite investment and inspection report)
