@@ -1,1 +1,1 @@
-Welcome to the rental_investment wiki!
+Welcome to the super_rental wiki!
