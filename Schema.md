@@ -18,12 +18,25 @@
 
 ## properties
 
-| column name 	| data type 	| details                        	|
-|-------------	|-----------	|--------------------------------	|
-| id          	| integer   	| not null, primary key          	|
-| body        	| string    	| not null                       	|
-| created_at  	| datetime  	| not null                       	|
-| updated_at  	| datetime  	| not null                       	|
+| column name       	| data type 	| details               	|
+|-------------------	|-----------	|-----------------------	|
+| id                	| integer   	| not null, primary key 	|
+| body              	| string    	| not null              	|
+| address           	| string    	| not null              	|
+| city              	| string    	| not null              	|
+| state             	| string    	| not null              	|
+| zipcode           	| integer   	| not null              	|
+| longitude         	| integer   	| not null              	|
+| altitude          	| integer   	| not null              	|
+| price             	| integer   	| not null              	|
+| rent              	| integer   	| not null              	|
+| total return      	| integer   	| not null              	|
+| annualized return 	| integer   	| not null              	|
+| gross yield       	| integer   	| not null              	|
+| cash flow         	| integer   	| not null              	|
+| appreciation      	| integer   	| not null              	|
+| created_at        	| datetime  	| not null              	|
+| updated_at        	| datetime  	| not null              	|
 
 * index on owner_id
 
