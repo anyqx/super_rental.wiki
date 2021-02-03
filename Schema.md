@@ -30,16 +30,16 @@
 | altitude          	| integer   	| not null              	|
 | price             	| integer   	| not null              	|
 | rent              	| integer   	| not null              	|
-| total return      	| integer   	| not null              	|
-| annualized return 	| integer   	| not null              	|
-| gross yield       	| integer   	| not null              	|
-| cash flow         	| integer   	| not null              	|
+| total_return         	| integer   	| not null              	|
+| annualized_return 	| integer   	| not null              	|
+| gross_yield       	| integer   	| not null              	|
+| cash_flow         	| integer   	| not null              	|
 | appreciation      	| integer   	| not null              	|
 | created_at        	| datetime  	| not null              	|
 | updated_at        	| datetime  	| not null              	|
 
 * index on owner_id
-
+* total_return refers to 10-year total return
 
 ## favorites
 
