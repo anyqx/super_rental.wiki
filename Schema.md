@@ -22,6 +22,9 @@
 |-------------------	|-----------	|-----------------------	|
 | id                	| integer   	| not null, primary key 	|
 | body              	| string    	| not null              	|
+| bedroom           	| integer    	| not null              	|
+| bathroom           	| integer    	| not null              	|
+| sqft           	| integer   	| not null              	|
 | address           	| string    	| not null              	|
 | city              	| string    	| not null              	|
 | state             	| string    	| not null              	|
@@ -30,6 +33,7 @@
 | altitude          	| integer   	| not null              	|
 | price             	| integer   	| not null              	|
 | rent              	| integer   	| not null              	|
+| cap_rate              | integer   	| not null              	|
 | total_return         	| integer   	| not null              	|
 | annualized_return 	| integer   	| not null              	|
 | gross_yield       	| integer   	| not null              	|
