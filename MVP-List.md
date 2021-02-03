@@ -7,10 +7,10 @@ SuperRental, a Roofstock clone, is an online marketplace application for users t
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (looking into comps details and favorite investment and inspection report)
 
-3.. index page and a show page
+### 3. index page and a show page
 using google map API
 
-### 3. favorite/like (2 days)
+### 4. favorite/like (2 days)
 * Logged in users can 'favorite' investments
 * Users can view detailed comps
 * Logged in users can  existing chirps (only create and delete)
@@ -19,7 +19,6 @@ using google map API
 * Users have a private dashboard of favorites
 * Users have a public profile of their favorites/listings/purchase history
 * make an offer/shopping cart, CRUD feature
-only doing consumer side, so no need to do (financepart)
 
 ### 6. Search Properties (1 day)
 * Users can search for properties
@@ -27,3 +26,4 @@ only doing consumer side, so no need to do (financepart)
 ### 7. Production README (0.5 days)
 
 bonus: upload a property(list)
+bonus: filter feature for search
