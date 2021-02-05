@@ -34,6 +34,7 @@
 | `price`             	| integer   	| not null              	|
 | `rent`              	| integer   	| not null              	|
 | `cap_rate`            | integer   	| not null              	|
+| `annualized_return`   | integer   	| not null              	|
 | `total_return`       	| integer   	| not null              	|
 | `gross_yield`       	| integer   	| not null              	|
 | `created_at`        	| datetime  	| not null              	|
