@@ -21,7 +21,8 @@
 | column name       	| data type 	| details               	|
 |-------------------	|-----------	|-----------------------	|
 | `id`                	| integer   	| not null, primary key 	|
-| `body`              	| string    	| not null              	|
+| `title`              	| string    	| not null              	|
+| `body`           	| integer    	| not null              	|
 | `bedroom`           	| integer    	| not null              	|
 | `bathroom`           	| integer    	| not null              	|
 | `sqft`           	| integer   	| not null              	|
