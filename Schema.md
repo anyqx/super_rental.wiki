@@ -35,10 +35,7 @@
 | `rent`              	| integer   	| not null              	|
 | `cap_rate`            | integer   	| not null              	|
 | `total_return`       	| integer   	| not null              	|
-| `annualized_return`	| integer   	| not null              	|
 | `gross_yield`       	| integer   	| not null              	|
-| `cash_flow`         	| integer   	| not null              	|
-| `appreciation`      	| integer   	| not null              	|
 | `created_at`        	| datetime  	| not null              	|
 | `updated_at`        	| datetime  	| not null              	|
 
