@@ -22,7 +22,6 @@
 |-------------------	|-----------	|-----------------------	|
 | `id`                	| integer   	| not null, primary key 	|
 | `title`              	| string    	| not null              	|
-| `body`           	| integer    	| not null              	|
 | `bedroom`           	| integer    	| not null              	|
 | `bathroom`           	| integer    	| not null              	|
 | `sqft`           	| integer   	| not null              	|
