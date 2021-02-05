@@ -3,6 +3,6 @@
 ## SuperRental Design Documents
 
 
-[SuperRental Live](github.com/anyqx/super_rental/wiki/Home)
+[SuperRental Live](https://github.com/anyqx/super_rental/wiki/Home)
 
-[Google](www.google.com)
+* [MVP List](https://github.com/anyqx/super_rental/wiki/MVP-List)
