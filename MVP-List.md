@@ -34,9 +34,3 @@ SuperRental, a Roofstock clone, is an online marketplace application for users t
 
 bonus: upload a property(list)
 bonus: filter feature for search
-
- 
- Estimates how long it will take the code each MVP
- Correctly formatted
- MVPs are listed in an ordered list
- Each MVP is broken down into bullet points
