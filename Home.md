@@ -1,1 +1,2 @@
-Welcome to the super_rental wiki!
+# Welcome to the super_rental wiki!
+
