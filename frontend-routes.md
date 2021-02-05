@@ -1,4 +1,4 @@
 # Frontend Routes
 
 * /
-> * HomePage
+** HomePage
