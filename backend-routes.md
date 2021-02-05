@@ -15,4 +15,4 @@
 * `DELETE /api/offers/:id` - removes item
 ### `favorites`
 * `POST /api/favorites` - favorites a property
-* `DELETE /api/favorites/:id` - removes a favorite
+* `DELETE /api/favorites/:id` - unfavorites a property
