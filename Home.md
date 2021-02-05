@@ -2,4 +2,7 @@
 
 ## SuperRental Design Documents
 
-SuperRental Live
+
+[SuperRental Live](github.com/anyqx/super_rental/wiki/Home)
+
+[Google](www.google.com)
