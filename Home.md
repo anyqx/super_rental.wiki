@@ -6,3 +6,5 @@
 [SuperRental Live](https://github.com/anyqx/super_rental/wiki/Home)
 
 * [MVP List](https://github.com/anyqx/super_rental/wiki/MVP-List)
+* [MVP List](https://github.com/anyqx/super_rental/wiki/MVP-List)
+* [MVP List](https://github.com/anyqx/super_rental/wiki/MVP-List)
