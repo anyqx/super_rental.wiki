@@ -3,7 +3,7 @@
 # API Endpoints
 ### `users`
 * `POST /api/users` - sign up
-* `POST /api/users/user_id` - user show page
+* `POST /api/users/:id` - user show page
 ### `session`
 * `POST /api/session` - sign in
 * `DELETE /api/session` - sign out
