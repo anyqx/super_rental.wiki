@@ -35,6 +35,7 @@
   favorites: {
     6: {
       id: 6,
+      user_id: 10,
       property_id: 15,
     }
   }
@@ -42,7 +43,8 @@
   offers: {
     1: {
       id: 1,
-      property_id: 24
+      user_id: 19,
+      property_id: 24,
       offer_price: 50000,
       down_payment: 20000,
       loan: 30000,
