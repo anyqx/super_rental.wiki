@@ -26,11 +26,11 @@ SuperRental, a Roofstock clone, is an online marketplace application for users t
 * User can update their offer by changing price or financing terms
 * User can rescind(delete) the offer they made on the property
 
-### 7. Search Properties (2/17/2021, 1 day)
-* Users can search for properties in the search box provided
-* Users can see matching properties as they search
-
-### 8. Production README (2/18/2021, 1 day)
+### 7. Production README (2/18/2021, 1 day)
 
 bonus: upload a property(list)
 bonus: filter feature for search
+
+### Bonus: Search Properties (2/17/2021, 1 day)
+* Users can search for properties in the search box provided
+* Users can see matching properties as they search
