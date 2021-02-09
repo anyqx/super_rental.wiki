@@ -29,8 +29,6 @@ SuperRental, a Roofstock clone, is an online marketplace application for users t
 ### 7. Production README (2/18/2021, 1 day)
 
 bonus: upload a property(list)
-bonus: filter feature for search
-
-### Bonus: Search Properties (2/17/2021, 1 day)
+bonus: search properties / filter
 * Users can search for properties in the search box provided
 * Users can see matching properties as they search
