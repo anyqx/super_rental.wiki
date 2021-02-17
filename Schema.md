@@ -41,7 +41,7 @@
 | `created_at`        	| datetime  	| not null              	|
 | `updated_at`        	| datetime  	| not null              	|
 
-* index on `owner_id`
+* index on `title`
 * `total_return` refers to 10-year total return
 
 ## `favorites`
