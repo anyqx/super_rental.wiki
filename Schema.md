@@ -21,6 +21,7 @@
 | column name       	| data type 	| details               	|
 |-------------------	|-----------	|-----------------------	|
 | `id`                	| integer   	| not null, primary key 	|
+| `owner_id`            | integer   	| not null, indexed, foreign_key|
 | `title`              	| string    	| not null              	|
 | `bedroom`           	| integer    	| not null              	|
 | `bathroom`           	| integer    	| not null              	|
