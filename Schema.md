@@ -66,7 +66,7 @@
 | `user_id`    	| integer   	| not null, indexed, foreign key 	|
 | `property_id`	| integer   	| not null, indexed, foreign key 	|
 | `offer_price` | float  	| not null          	                |
-| `terms`.      | string   	| not null         	                |
+| `terms`      | string   	| not null         	                |
 | `created_at` 	| datetime  	| not null                       	|
 | `updated_at` 	| datetime  	| not null                       	|
 
