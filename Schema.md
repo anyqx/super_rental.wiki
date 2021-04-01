@@ -58,7 +58,7 @@
 * `property_id` references `properties`
 * index on `[:user_id, :property_id], unique: true`
 
-## `offers`(shopping cart feature)
+## `CartItems`(shopping cart feature)
 
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
